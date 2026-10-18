@@ -3,7 +3,7 @@
 Запуск демо зі статті N. Carion et al. "End-to-End Object Detection with Transformers" (ECCV 2020),
 https://arxiv.org/abs/2005.12872, офіційний код - https://github.com/facebookresearch/detr
 
-Грабченко Олександр, ФБ-33.
+Грабченко Олександр, Стогнійчук Інна, ФБ-33.
 
 ## Що тут
 
